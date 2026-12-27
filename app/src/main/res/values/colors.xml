@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="xanh_dam">#0F2A3F</color>
+    <color name="xanh_la">#157A45</color>
+    <color name="nen_thong_ke">#E7F5EC</color>
+    <color name="xanh_email">#1C5D99</color>
+    <color name="xam_chu">#5B6770</color>
+    <color name="xam_dam">#1F2933</color>
+</resources>

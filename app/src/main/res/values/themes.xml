@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Theme chính của ứng dụng: Material 3, không có ActionBar mặc định (dùng Toolbar trong layout). -->
+    <style name="Base.Theme.A14_231A290086" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.A14_231A290086" parent="Base.Theme.A14_231A290086" />
+</resources>
